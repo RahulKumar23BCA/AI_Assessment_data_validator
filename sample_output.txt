@@ -1,0 +1,16 @@
+=== Assessment Data Validation Report ===
+
+Schema validation passed.
+
+Duplicate answers found:
+- session_id=1, question_id=101, duplicates=2
+
+Invalid question references found:
+- answer_id=4, invalid question_id=105
+
+Invalid session references found:
+- answer_id=5, invalid session_id=5
+
+Null or empty answers found:
+- answer_id=6, session_id=2, question_id=102
+

@@ -1,0 +1,22 @@
+Assessment Data Validation and Integrity Rules
+
+1. Required tables must exist:
+   - sessions
+   - questions
+   - answers
+
+2. Each session must have a unique session_id.
+
+3. Each question must have a unique question_id.
+
+4. Each answer must have a unique answer_id.
+
+5. A session must not answer the same question more than once.
+
+6. Every answer must reference a valid session_id from the sessions table.
+
+7. Every answer must reference a valid question_id from the questions table.
+
+8. answer_text must not be NULL or empty.
+
+9. Invalid references and duplicate answers must be reported in the validation output.
